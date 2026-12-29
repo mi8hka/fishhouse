@@ -13,7 +13,7 @@ body{font-size:16px}
 .tabbar a.is-active svg{stroke:currentColor}
 .view:has(.welcome){padding:0 0 48px;max-width:none}
 .welcome{display:grid;grid-template-columns:55% 45%;position:relative;text-align:left;padding:0;isolation:isolate;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 40% 40%,#fffdf4,#ece8d9)}
-.welcome__art{grid-column:2;grid-row:1/9;width:100%;height:100%;margin:0;aspect-ratio:auto;background:#183731 url(journal.webp) 50% 50%/cover;border-radius:0;box-shadow:none;border:0}
+.welcome__art{grid-column:2;grid-row:1/9;width:100%;height:100%;margin:0;aspect-ratio:auto;background:transparent url(club.webp) 46% center/min(94%,62vh,640px) auto no-repeat;mix-blend-mode:multiply;border-radius:0;box-shadow:none;border:0}
 .welcome__art .go__scene{display:none}
 .welcome__art:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#0b17100d,transparent 58%,#0a1f1b6e)}
 .welcome>:not(.welcome__art){grid-column:1;margin-inline:clamp(24px,6.2vw,146px);justify-self:start}
@@ -47,8 +47,8 @@ body{font-size:16px}
  .topbar__brand{font-size:21px}
  .topbar__site{font-size:12px;padding:7px 12px 7px 8px}
  .welcome{display:flex;flex-direction:column;align-items:stretch}
- .welcome__art{order:-2;height:clamp(175px,50vw,310px);background-position:50% 49%}
- .welcome .welcome__sub{order:-1;font-size:10px;margin-top:28px;margin-bottom:13px}
+ .welcome__art{order:-2;height:clamp(206px,60vw,296px);background-size:auto 94%;background-position:center bottom}
+ .welcome .welcome__sub{order:-1;font-size:10px;margin-top:18px;margin-bottom:13px}
  .welcome h1{font-size:clamp(62px,19vw,108px);margin-bottom:16px}
  .welcome p:not([class]){font-size:15px;line-height:1.46;margin-bottom:20px}
  .welcome .btn--primary{justify-content:space-between;padding:15px 20px}
@@ -58,3 +58,9 @@ body{font-size:16px}
  .teaser__item strong{font-size:22px}
 }
 @media(prefers-reduced-motion:no-preference){.welcome h1{animation:land .65s ease-out}.welcome__art{animation:land 1s ease-out}@keyframes land{from{opacity:.55;translate:0 6px}}}
+
+/* Клубная эмблема */
+.topbar__brand img{width:48px;height:48px;filter:invert(1);mix-blend-mode:screen}
+.welcome__art:after{display:none}
+@media(min-width:761px){.welcome__art{background-size:min(90%,560px) auto;background-position:20% center}}
+@media(max-width:760px){.topbar__brand img{width:40px;height:40px}.welcome .welcome__sub{align-self:center}.welcome .welcome__sub:after{content:'';width:42px;height:2px;background:currentColor}.welcome h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.welcome__art{margin-top:10px}.welcome p:not([class]){text-align:center}}
