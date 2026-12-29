@@ -1,0 +1,56 @@
+.hero{
+ background:radial-gradient(ellipse at 80% 30%,#ffd093,transparent 46%),linear-gradient(160deg,#fff5de 26%,#b5d6c9);
+}
+.hero__title{font-size:clamp(4rem,9vw,9rem);line-height:.89;letter-spacing:-.05em;color:#103d47}
+.hero__art{width:min(100%,510px);position:relative;isolation:isolate}
+.hero__art:before,.hero__art:after{content:"";position:absolute;inset:-5%;border:1px solid #13495847;border-radius:50%;z-index:-1}
+.hero__art:after{inset:-10%;border-style:dashed}
+.hero__eyebrow,.promo__eyebrow{letter-spacing:.14em}
+.promo__title,.game-hero__title,.section__title{letter-spacing:-.035em}
+@media(min-width:960px){.hero__inner{min-height:54vh}.hero__text{max-width:28em}}
+@media(prefers-reduced-motion:no-preference){
+ .hero__art:after{animation:drift 110s linear infinite}
+ @keyframes drift{to{transform:rotate(360deg)}}
+ @supports(animation-timeline:view()){
+ .promo__title,.section__title{animation:surface linear both;animation-timeline:view();animation-range:entry 0% entry 90%}
+ @keyframes surface{from{opacity:.3;translate:0 32px}}
+ }}
+/* Fishhouse · Рассвет */
+.hero__title{max-width:3.85em;font-style:italic;font-weight:500;color:#ac4024;margin:.2em 0 .28em}
+.hero__title::first-line{font-style:normal;font-weight:700;color:#103d47}
+.hero__text{color:#314e51;text-wrap:pretty}
+.hero__art:before{inset:-8%;border:0;background:repeating-conic-gradient(#15485577 0 .32deg,transparent .32deg 5deg);mask:radial-gradient(closest-side,transparent 95%,black 95.5%,black 99%,transparent 99.5%)}
+.hero__art:after{inset:-11%;border-style:solid;border-top:3px solid #bc4e29;border-bottom-color:transparent}
+.hero__art{width:min(90%,490px)}
+.hero__eyebrow,.promo__eyebrow{display:flex;align-items:center;font-size:.84rem;text-transform:uppercase;gap:12px}
+.hero__eyebrow:after,.promo__eyebrow:after{content:"";width:64px;height:1px;background:currentColor;opacity:.65}
+.hero__eyebrow,.promo--journal .promo__eyebrow{color:#963518}
+.btn.btn--accent{background:#b54120}
+.home .btn{border-radius:100px;padding:15px 24px}
+.promo__title,.section__title{text-wrap:balance}
+.promo__text{line-height:1.55}
+.promo--journal .promo__list li{border-top:1px solid #163b4536;padding-block:10px}
+.promo--journal .promo__list li:before{top:1em}
+@media(min-width:961px){
+ .hero__inner,.promo__inner{width:min(88%,1280px)}
+ .hero{padding-block:clamp(72px,7vw,125px) clamp(130px,10vw,170px)}
+ .hero__actions{gap:16px}
+ .promo__art--framed{outline:1px solid #e9dcc08c;outline-offset:14px}
+}
+@media(max-width:960px){
+ .hero__art{width:min(54vw,290px)}
+ .hero__inner{gap:clamp(34px,6vw,60px)}
+ .hero__content{text-align:center}
+ .hero__title{margin-inline:auto;font-size:clamp(3.9rem,15vw,6rem)}
+ .hero__text{margin-inline:auto;max-width:30em}
+ .hero__actions,.hero__eyebrow{justify-content:center}
+ .hero__eyebrow:after{display:none}
+ .hero{padding-block:46px 100px}
+ .home .hero .btn{padding:12px 16px;font-size:1rem}
+}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){
+ .home .btn .icon--arrow{transition:translate .25s}
+ .home .btn:hover .icon--arrow{translate:4px}
+ .promo__art .art{transition:scale .7s ease}
+ .promo__art:hover .art{scale:1.045}
+}
