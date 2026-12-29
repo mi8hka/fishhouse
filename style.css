@@ -566,114 +566,6 @@ p { margin: 0 0 1em; }
 .home .site-footer__wave { display: none; }
 .home .section--calendar { background: linear-gradient(180deg, var(--water), var(--deep) 85%); }
 
-/* ---------- Игра «Легенда реки»: промо на главной и страница на фоне заставки ---------- */
-.promo--game, .game-hero {
-	color: #fff;
-	background: linear-gradient(90deg, rgb(12 34 30 / .88) 0%, rgb(12 34 30 / .6) 45%, rgb(12 34 30 / .1) 80%), var(--game-splash) center / cover, #2c3b2a;
-}
-.promo--game { padding-top: clamp(110px, 13vw, 190px); }
-.promo--game .promo__inner { grid-template-columns: minmax(0, 640px); }
-.promo--game .promo__title, .game-hero__title { color: #fff; text-shadow: 0 2px 24px rgb(0 0 0 / .35); }
-.promo--game .promo__eyebrow, .game-hero .promo__eyebrow { color: var(--sand); }
-.promo--game .promo__text { color: rgb(255 255 255 / .88); }
-.promo__text--small { margin-top: 12px; font-size: 1rem !important; color: rgb(233 220 192 / .9) !important; }
-.promo--game .promo__wave, .game-hero .promo__wave { fill: var(--paper); }
-.promo__wave-top { position: absolute; left: 0; top: -1px; width: 100%; height: 70px; fill: var(--paper); }
-
-.game-hero { position: relative; overflow: hidden; display: flex; align-items: center; min-height: min(86vh, 760px); padding-block: clamp(64px, 9vw, 120px) clamp(110px, 12vw, 170px); }
-.game-hero__inner { width: 100%; }
-.game-hero__inner > * { max-width: 640px; }
-.game-hero__title { font-size: clamp(3rem, 9vw, 6.4rem); line-height: .95; letter-spacing: -.02em; margin: .25em 0 .3em; }
-.game-hero__text { font-size: clamp(1.1rem, 1.8vw, 1.35rem); color: rgb(255 255 255 / .9); }
-.game-hero__note { margin-top: 18px; font-size: .95rem; color: rgb(233 220 192 / .85); }
-
-.game-features { display: grid; gap: 24px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); }
-.game-feature { padding: 26px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
-.game-feature h3 { margin: 14px 0 8px; font-size: 1.35rem; }
-.game-feature p { margin: 0; color: var(--muted); }
-.game-feature__icon { width: 40px; height: 40px; padding: 8px; border-radius: 12px; background: rgb(31 111 120 / .1); color: var(--water); }
-
-.game-fish__list { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); margin: 0; padding: 0; list-style: none; }
-.game-fish__item { display: grid; gap: 4px; padding: 16px; border-radius: var(--radius); background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .12); }
-.game-fish__item img { width: 100%; aspect-ratio: 16 / 9; object-fit: contain; margin-bottom: 8px; }
-.game-fish__item strong { font: 700 1.25rem/1.2 var(--serif); color: #fff; }
-.game-fish__item small { font: 500 .9rem var(--sans); color: var(--sand); margin-left: 4px; }
-.game-fish__item span { color: rgb(230 241 239 / .75); font-size: .95rem; }
-
-.game-duo { display: grid; gap: clamp(32px, 5vw, 64px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); align-items: start; }
-.game-board__list { margin: 20px 0; padding: 0; list-style: none; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); overflow: hidden; }
-.game-board__list li { display: grid; grid-template-columns: 36px 1fr auto; gap: 12px; align-items: center; padding: 12px 16px; }
-.game-board__list li + li { border-top: 1px solid var(--line); }
-.game-board__place { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--sand); font: 800 1rem/1 var(--serif); }
-.game-board__list li:first-child .game-board__place { background: var(--accent); color: #fff; }
-.game-board__who small { display: block; color: var(--muted); }
-.game-board__kg { font-weight: 700; color: var(--water); white-space: nowrap; }
-.game-board__empty { margin: 20px 0; color: var(--muted); }
-.game-account { padding: clamp(24px, 4vw, 36px); border-radius: var(--radius); background: linear-gradient(160deg, #f6dcbc, #f3e6cd); }
-.game-account > p { margin: 16px 0 0; }
-/* сразу за игрой календарь — одна волна вместо двух */
-.promo--game:has(+ .section--calendar) .promo__wave { fill: var(--water); }
-.promo--game + .section--calendar .section__wave-top { display: none; }
-.promo--game + .section--calendar { padding-top: clamp(48px, 6vw, 80px); }
-@media (max-width: 700px) {
-	.promo--game, .game-hero { background: linear-gradient(180deg, rgb(12 34 30 / .78), rgb(12 34 30 / .62) 60%, rgb(12 34 30 / .8)), var(--game-splash) 30% center / cover, #2c3b2a; }
-	.game-fish__item { padding: 12px; }
-	.game-fish__item small { display: block; margin: 2px 0 0; }
-}
-
-/* Предание Тимофеича: ночной берег */
-.game-story {
-	position: relative; color: rgb(230 236 228 / .86); padding-block: clamp(64px, 9vw, 120px);
-	background: radial-gradient(700px 420px at 85% 10%, rgb(233 220 192 / .12), transparent 70%), linear-gradient(180deg, #102a2b 0%, #0b1d1f 100%);
-}
-.game-story__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); gap: clamp(32px, 6vw, 80px); align-items: start; }
-.game-story .promo__eyebrow { color: var(--accent); }
-.game-story__title { color: #fff; font-size: clamp(2.2rem, 5vw, 3.8rem); line-height: 1.05; margin: .35em 0 .6em; }
-.game-story__text { max-width: 40em; }
-.game-story__text p { font: 400 clamp(1.1rem, 1.5vw, 1.25rem)/1.75 var(--sans); margin: 0 0 1.1em; }
-.game-story__lead::first-letter { float: left; margin: .08em .12em 0 0; font: 800 4.2em/.8 var(--serif); color: var(--sand); }
-.game-story__end { color: #fff; }
-.game-story__end b { color: var(--sand); }
-.game-story__side { position: sticky; top: 100px; display: grid; gap: 24px; }
-.game-story__facts { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; }
-.game-story__facts li { padding: 16px 18px; border-radius: 14px; background: rgb(255 255 255 / .05); border: 1px solid rgb(255 255 255 / .1); line-height: 1.35; }
-.game-story__facts strong { display: block; font: 800 2.2rem/1 var(--serif); color: var(--sand); margin-bottom: 4px; }
-.game-story__quote { margin: 0; padding: 22px 24px; border-left: 4px solid var(--accent); border-radius: 0 14px 14px 0; background: rgb(228 87 46 / .1); }
-.game-story__quote p { margin: 0; font: 500 italic 1.3rem/1.4 var(--serif); color: #fff; }
-.game-story__quote cite { display: block; margin-top: 10px; font-style: normal; font-size: .9rem; color: rgb(230 236 228 / .65); }
-
-/* Путь игрока */
-.game-path__steps { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); margin: 0; padding: 0; list-style: none; counter-reset: step; }
-.game-path__steps li { position: relative; display: grid; gap: 8px; align-content: start; padding: 56px 20px 22px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); counter-increment: step; }
-.game-path__steps li::before { content: counter(step); position: absolute; top: 16px; left: 20px; display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--water); color: #fff; font: 800 .95rem/1 var(--serif); }
-.game-path__steps li:last-child { background: linear-gradient(160deg, #12485a, #0c3341); border-color: transparent; }
-.game-path__steps li:last-child::before { background: var(--accent); }
-.game-path__steps li:last-child strong { color: #fff; }
-.game-path__steps li:last-child span { color: rgb(217 236 234 / .82); }
-.game-path__steps strong { font: 700 1.25rem/1.2 var(--serif); color: var(--ink); }
-.game-path__steps span { color: var(--muted); font-size: .98rem; }
-
-/* Как играть */
-.game-howto { background: linear-gradient(180deg, var(--paper), #efe6d3); }
-.game-howto__grid { display: grid; gap: 24px; grid-template-columns: 1.3fr 1fr 1fr; align-items: start; }
-@media (max-width: 1100px) { .game-howto__grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); } }
-.game-howto__card { padding: 26px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow); }
-.game-howto__card h3 { margin: 0 0 14px; font-size: 1.35rem; }
-.game-howto__card dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 14px; margin: 0; }
-.game-howto__card dt { font-weight: 700; color: var(--water); }
-.game-howto__card dd { margin: 0; color: var(--muted); }
-.game-howto__card ol { margin: 0; padding-left: 1.2em; display: grid; gap: 10px; color: var(--muted); }
-.game-howto__card--tips { background: linear-gradient(160deg, #f6dcbc, #f3e6cd); border-color: transparent; }
-.game-howto__card--tips ol { color: var(--ink); }
-.game-howto__tip { margin: 16px 0 0; padding-top: 14px; border-top: 1px dashed var(--line); font-size: .95rem; color: var(--muted); }
-.game-howto kbd { display: inline-block; min-width: 1.6em; padding: 1px 6px; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 6px; background: #fff; font: 600 .82rem/1.4 var(--sans); color: var(--ink); text-align: center; }
-
-@media (max-width: 860px) {
-	.game-story__inner { grid-template-columns: 1fr; }
-	.game-story__side { position: static; }
-	.game-howto__card dl { grid-template-columns: 1fr; gap: 2px; }
-	.game-howto__card dd { margin-bottom: 8px; }
-}
 /* Fishhouse — река */
 body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#102924;--sans:Arial,Helvetica,sans-serif;--wrap:1620px;--gutter:clamp(22px,5.3vw,110px);--night:#071d20;background:var(--night);font:16px/1.5 var(--sans)}
 .home .site-header{position:absolute;inset:0 0 auto;background:none;backdrop-filter:none;border:0}
@@ -725,15 +617,8 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
 .home .promo__facts li{border:0;border-bottom:1px solid #10292440;border-radius:0;padding:8px 10px 8px 0;font-size:14px;background:none}
 .home .promo__facts strong{color:inherit}
 .home .promo--journal{color:var(--paper);background:#102e2e}
-.home .promo--journal .promo__art{background:radial-gradient(ellipse,#265353,transparent 72%);position:relative;border:0;border-radius:0;aspect-ratio:auto;overflow:hidden}
-.home .promo--journal .promo__art:before,.home .promo--journal .promo__art:after{content:'';position:absolute;inset:0}
-.home .promo--journal .promo__art:before{background:repeating-radial-gradient(circle,#f9d79c55 0 1px,transparent 1px 48px);mask:radial-gradient(closest-side,black 55%,transparent)}
-.home .promo--journal .promo__art:after{background:url(assets/img/game/fish_pike.webp) center/85% auto no-repeat;rotate:-13deg;filter:drop-shadow(0 28px 20px #0006)}
 .home .promo__list li{font-size:15px;padding:12px 0 12px 24px;border-top:1px solid #fff3}
 .home .promo__list li:before{background:var(--sand);width:6px;height:6px;top:20px}
-.home .promo--game{background:linear-gradient(90deg,#061e22f5,transparent 95%),var(--game-splash) center/cover;color:white}
-.home .promo--game .promo__inner{display:block;max-width:var(--wrap)}
-.home .promo--game .promo__content{max-width:850px;padding-block:12vw}
 .home .promo__text--small{margin-top:20px;font-size:14px}
 .home .section--calendar,.home .site-footer__body{background:var(--night);color:white}
 .home .section--calendar{padding:7vw 0}
@@ -747,8 +632,6 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
  @keyframes come-in{from{opacity:0;translate:0 20px}}
  @supports(animation-timeline:view()){
   .home .promo__content{animation:come-in linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
-  .home .promo--journal .promo__art:after{animation:swim linear both;animation-timeline:view()}
-  @keyframes swim{from{translate:12% 9%}to{translate:-10% -7%}}
  }
 }
 @media(max-width:960px){
@@ -759,11 +642,7 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
  .home .promo .promo__inner{grid-template-columns:100%}
  .home .promo__art{min-height:0;height:58vw;order:-1}
  .home .promo__content{padding-block:58px}
- .home .promo--journal .promo__art{height:51vw;margin-top:30px}
- .home .promo--journal .promo__art:after{background-size:64% auto}
  .home .promo--journal .promo__content{padding-top:10px}
- .home .promo--game .promo__content{padding-block:80px}
- .home .promo--game{background:linear-gradient(90deg,#071d20ed,#071d2070),var(--game-splash) center/cover}
 }
 @media(max-width:700px){
  .home .brand__name{font-size:25px}
@@ -793,3 +672,8 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
 }
 @media(min-width:701px) and (max-width:960px){.home .hero:before{background-position:79% center}}
 @media(max-width:360px){.home .hero__actions .icon{display:none}}
+.home .promo--journal .promo__art{background:url(journal.webp) center/cover;border:none;border-radius:0;aspect-ratio:auto}
+@media(max-width:960px){.home .promo--journal .promo__content{padding-top:56px}}
+.home .brand__mark{width:46px;height:46px}
+.home .brand__name{font-weight:700;letter-spacing:-.055em}
+@media(max-width:700px){.home .brand__mark{width:38px;height:38px}}

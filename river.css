@@ -49,15 +49,8 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
 .home .promo__facts li{border:0;border-bottom:1px solid #10292440;border-radius:0;padding:8px 10px 8px 0;font-size:14px;background:none}
 .home .promo__facts strong{color:inherit}
 .home .promo--journal{color:var(--paper);background:#102e2e}
-.home .promo--journal .promo__art{background:radial-gradient(ellipse,#265353,transparent 72%);position:relative;border:0;border-radius:0;aspect-ratio:auto;overflow:hidden}
-.home .promo--journal .promo__art:before,.home .promo--journal .promo__art:after{content:'';position:absolute;inset:0}
-.home .promo--journal .promo__art:before{background:repeating-radial-gradient(circle,#f9d79c55 0 1px,transparent 1px 48px);mask:radial-gradient(closest-side,black 55%,transparent)}
-.home .promo--journal .promo__art:after{background:url(assets/img/game/fish_pike.webp) center/85% auto no-repeat;rotate:-13deg;filter:drop-shadow(0 28px 20px #0006)}
 .home .promo__list li{font-size:15px;padding:12px 0 12px 24px;border-top:1px solid #fff3}
 .home .promo__list li:before{background:var(--sand);width:6px;height:6px;top:20px}
-.home .promo--game{background:linear-gradient(90deg,#061e22f5,transparent 95%),var(--game-splash) center/cover;color:white}
-.home .promo--game .promo__inner{display:block;max-width:var(--wrap)}
-.home .promo--game .promo__content{max-width:850px;padding-block:12vw}
 .home .promo__text--small{margin-top:20px;font-size:14px}
 .home .section--calendar,.home .site-footer__body{background:var(--night);color:white}
 .home .section--calendar{padding:7vw 0}
@@ -71,8 +64,6 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
  @keyframes come-in{from{opacity:0;translate:0 20px}}
  @supports(animation-timeline:view()){
   .home .promo__content{animation:come-in linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
-  .home .promo--journal .promo__art:after{animation:swim linear both;animation-timeline:view()}
-  @keyframes swim{from{translate:12% 9%}to{translate:-10% -7%}}
  }
 }
 @media(max-width:960px){
@@ -83,11 +74,7 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
  .home .promo .promo__inner{grid-template-columns:100%}
  .home .promo__art{min-height:0;height:58vw;order:-1}
  .home .promo__content{padding-block:58px}
- .home .promo--journal .promo__art{height:51vw;margin-top:30px}
- .home .promo--journal .promo__art:after{background-size:64% auto}
  .home .promo--journal .promo__content{padding-top:10px}
- .home .promo--game .promo__content{padding-block:80px}
- .home .promo--game{background:linear-gradient(90deg,#071d20ed,#071d2070),var(--game-splash) center/cover}
 }
 @media(max-width:700px){
  .home .brand__name{font-size:25px}
@@ -117,3 +104,8 @@ body.home{--ink:#112b29;--paper:#f4f1e7;--sand:#f5bf85;--accent:#fcac6c;--deep:#
 }
 @media(min-width:701px) and (max-width:960px){.home .hero:before{background-position:79% center}}
 @media(max-width:360px){.home .hero__actions .icon{display:none}}
+.home .promo--journal .promo__art{background:url(journal.webp) center/cover;border:none;border-radius:0;aspect-ratio:auto}
+@media(max-width:960px){.home .promo--journal .promo__content{padding-top:56px}}
+.home .brand__mark{width:46px;height:46px}
+.home .brand__name{font-weight:700;letter-spacing:-.055em}
+@media(max-width:700px){.home .brand__mark{width:38px;height:38px}}

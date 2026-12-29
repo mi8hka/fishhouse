@@ -54,10 +54,9 @@
  text('.hero__text','Ведите дневник рыбалок, следите за клёвом и помогайте сохранять реки чистыми.');
  text('#helpthefish .promo__title','Где реке нужна помощь');
  text('#rybuchet .promo__title','Каждый улов — своя история');
- text('#game .promo__title','Легенда реки');
  const bar=document.createElement('nav');
  bar.className='river-nav';bar.setAttribute('aria-label','Разделы главной страницы');
- for(const [id,title] of [['helpthefish','Карта водоёмов'],['rybuchet','Дневник рыбалок'],['game','Игра']]){
+ for(const [id,title] of [['helpthefish','Карта водоёмов'],['rybuchet','Дневник рыбалок'],['bite','Календарь']]){
    const section=document.getElementById(id);
    if(!section)continue;
    const a=document.createElement('a');a.href='#'+id;
